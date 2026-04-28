@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+}
+
+.container {
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #e6f4ea, #d8f3dc);
+}
+
+.logo {
+  font-size: 42px;
+  color: #2d6a4f;
+  margin-bottom: 10px;
+}
+
+.headline {
+  font-size: 34px;
+}
+
+.headline span {
+  color: #40916c;
+}
+
+.subtext {
+  max-width: 500px;
+  margin: 15px auto;
+  color: #555;
+  font-style: italic;
+}
+
+/* 🔥 BUTTON UPGRADE */
+.btn-primary {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #40916c, #52b788);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #2d6a4f, #40916c);
+}
+
+/* SECTION */
+.section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.light {
+  background: #f8f9fa;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* 🔥 CARD UPGRADE */
+.card {
+  background: #ffffff;
+  padding: 25px;
+  width: 230px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* STEPS */
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.step {
+  background: white;
+  padding: 20px;
+  width: 210px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.step span {
+  font-weight: bold;
+  font-size: 22px;
+  color: #2d6a4f;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 70px 20px;
+  background: #e6f4ea;
+}

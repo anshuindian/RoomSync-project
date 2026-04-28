@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ffe5ec, #f8edeb);
+}
+
+/* Card UI */
+.card-ui {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card-ui:hover {
+  transform: translateY(-5px);
+}
+
+/* Buttons */
+.btn-main {
+  background: linear-gradient(135deg, #e63946, #ff6b6b);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-main:hover {
+  transform: scale(1.05);
+}
+
+/* Inputs */
+.input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}

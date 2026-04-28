@@ -37,6 +37,9 @@ Built with Spring Boot + React as a full-stack learning project.
 | Backend   | Spring Boot (Java)|
 | Database  | MySQL             |
 | Styling   | Plain CSS + inline styles |
+
+#Project structure
+
 matchiq-project/
 ├── backend/
 │   └── src/main/java/com/example/app/
